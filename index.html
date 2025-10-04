@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<form name="f" action="#" method="get">
+    <label for="name">Nome Completo</label>
+    <input type="text" name="nome" required pattern="^[\s\w]{15,60}$" oninvalid="mudaMensagem()">
+    <label for="nomeM">Nome Materno</label>
+    <input type="text" name="nomeM" required pattern="^[\s\w]{15,60}$" oninvalid="mudaMensagem()">
+    <label for="date">Data de Nascimento</label>
+    <input type="date" name="date" required>
+    <label>Gênero</label>
+    <select required>
+        <option value="gender">Gênero</option>
+        <option value="gender">Feminino</option>
+        <option value="gender">Masculino</option>
+        <option value="gender">Outro</option>
+    </select>
+    <label for="email">Email</label>
+    <input type="email" name="email" required>
+    <label for="cpf">CPF</label>
+    <input type="text" name="cpf" required>
+    <label for="cell">Celular</label>
+    <input type="text" name="cell" required>
+    <label for="tell">Telefone Fixo</label>
+    <input type="text" name="tell" required>
+    <label for="adress">Endereço Completo</label>
+    <input type="text" name="adress" required>
+    <label for="login">Login</label>
+    <input type="text" name="login" required pattern="^[A-Za-z]{6}$" oninvalid="mudaMensagem()">
+    <label for="senha">Senha</label>
+    <input type="password" name="senha" required pattern="^[A-Za-z]{8}$" oninvalid="mudaMensagem()">
+    <label for="senhaConfirm">Confirme sua Senha</label>
+    <input type="password" name="senhaConfirm" required pattern="^[A-Za-z]{8}$" oninvalid="mudaMensagem()">
+    <input type="submit" value="Enviar">
+</form>
+<script src="script.js"></script>
+</body>
+</html>

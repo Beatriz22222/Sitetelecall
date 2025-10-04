@@ -1,0 +1,145 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+.img-fluid {
+    display: flex;
+    flex-wrap: wrap;
+}
+.border {
+    border: 2px solid rgb(8, 74, 128);
+    width: 25%;
+    
+}
+  
+.info-second {
+    margin-top: 2rem;
+    margin-bottom:40px;
+    font-size: 25px;
+}
+.info-second button {
+    font-size: 20px;
+    padding: 10px;
+    background-color: rgb(8, 74, 128);
+    border-radius: 5px;
+    border: none;
+}
+button:hover {
+    background-color: brown;
+}
+.box1 {
+    width:300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box2 {
+ width: 300px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ 
+}
+.box3 {
+    width: 300px;
+    display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+.boxes img {
+   width: 280px;
+   height: 170px;
+}
+.box2 img {
+    width: 150px;
+    height: 150px;
+
+}
+.box3 img{
+    width: 82px;
+    height: 150px;
+}
+.boxes {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+.boxes p {
+    margin: 25px;
+    text-align: justify;
+}
+.title2 {
+    padding-left: 6rem;
+   
+}
+.content2 {
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-start;
+   
+}
+.border2 {
+    border: 2px solid rgb(8, 74, 128);
+    width: 100px;
+}
+.photo img {
+    width: 430px;
+    height: 211px;
+}
+.content3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 5rem;
+}
+.info3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-top: 40px;
+    flex-wrap: wrap;
+
+}
+
+.list1 li {
+    margin-bottom: 1rem;
+}
+.info-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 200px;
+    height: 250px;
+    margin-top: 4rem;
+    border: 1px solid rgb(179, 54, 54);
+    margin-left: 8px;
+    margin-bottom: 5rem;
+    border-radius: 5px;
+}
+
+.info-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.content4 {
+    margin-top: 7rem;
+}
+footer {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-around;
+   margin-bottom: 3rem;
+   border-top: 1px solid rgb(170, 170, 170);
+   flex-wrap: wrap;
+}
+
